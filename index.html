@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset= "UTF-8" />
+    <title>PEAK Badge Tracker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <main>
+        <header>
+            <div>
+                <h1>
+                    PEAK Badge Tracker
+                </h1>
+                <div class="subtitle">
+                    Track badges as you earn them! Your progress is saved in the browser.  
+                </div>
+            </div>
+        </header>
+
+        <section class="controls">
+            <input
+                id="searchInput"
+                type="search"
+                placeholder="Search by badge name, reward, or description" />
+            <select id="filterSelect">
+                <option value="all">All badges</option>
+                <option value="unlocked">Only completed</option>
+                <option value="locked">Only not completed</option>
+                <option value="original">Only original badges</option>
+                <option value="new">Only non-original badges</option>
+            </select>
+            <button id="resetButton" title="Clear all saved progress">
+                Reset Progress
+            </button>
+        </section>
+
+        <section id="stats" class="stats"></section>
+
+        <section id="badgeList" class="badge-grid"></section>
+
+        <div id="emptyState" class="empty-state" style="display:none;">
+            No badges match your filters/search. Try changing the filter or clear the search.
+        </div>
+    </main>
+
+    <script src="app.js"></script>
+    <script src="badges.js"></script>
+</body>
+</html>
