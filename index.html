@@ -4,7 +4,7 @@
     <meta charset= "UTF-8" />
     <title>PEAK Badge Tracker</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
     <main>
@@ -23,13 +23,13 @@
             <input
                 id="searchInput"
                 type="search"
-                placeholder="Search by badge name, reward, or description" />
+                placeholder="Search by badge name, reward, or description..." />
             <select id="filterSelect">
                 <option value="all">All badges</option>
                 <option value="unlocked">Only completed</option>
                 <option value="locked">Only not completed</option>
                 <option value="original">Only original badges</option>
-                <option value="new">Only non-original badges</option>
+                <option value="nonoriginals">Only non-original badges</option>
             </select>
             <button id="resetButton" title="Clear all saved progress">
                 Reset Progress
@@ -45,7 +45,7 @@
         </div>
     </main>
 
-    <script src="app.js"></script>
-    <script src="badges.js"></script>
+    <script src="js/badges.js"></script>
+    <script src="js/app.js"></script>
 </body>
 </html>
